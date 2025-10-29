@@ -8,20 +8,20 @@ import {
 } from 'lucide-react'; 
 
 // --- Customizable Variables (Personal Information) ---
-const MY_NAME = "Kusuma V";
+const MY_NAME = "Panga Phansiwar Naidu";
 const MY_TITLE = "Data Analyst Intern";
 const MY_BIO =
   "I am a highly motivated Data Analyst Intern with a strong foundation in Python (Pandas, NumPy) and SQL (MySQL). My passion lies in transforming raw data into actionable insights, specifically focused on fraud pattern analysis and process optimization. I thrive on challenges, having developed projects like a Transaction Fraud Analyzer and a Job Portal Resume Keyword Analyzer. I am proficient in creating dynamic visualizations using Power BI and Streamlit to communicate complex findings effectively, driving data-informed decisions.";
 
 // **************************************************************************************************************************************************
-const PROFILE_IMAGE_URL = "https://github.com/kusuma-13/FUTURE_FS_01/blob/main/frontend/src/assets/profile_photo.jpg?raw=true"; 
+const PROFILE_IMAGE_URL = "https://github.com/phanip12/FUTURE_FS_01/blob/main/frontend/src/assets/phani.jpeg?raw=true"; 
 // **************************************************************************************************************************************************
 
 const ACCENT_COLOR_CLASS = "sky"; // Change 'sky' to 'emerald', 'violet', or 'rose' to change theme
-const MY_EMAIL = "kusumavkusumav13@gmail.com";
-const MY_PHONE = "+91 74838 80867"; 
-const MY_GITHUB = "https://github.com/kusuma-13";
-const MY_LINKEDIN = "https://linkedin.com/in/kusuma-v";
+const MY_EMAIL = "pangaphaniswar12@gmail.com";
+const MY_PHONE = "+91 9182784200"; 
+const MY_GITHUB = "https://github.com/phanip12";
+const MY_LINKEDIN = "https://linkedin.com/in/panga-phaniswar";
 
 const ACCENT_COLORS = {
     500: `${ACCENT_COLOR_CLASS}-500`,
@@ -34,20 +34,12 @@ const ACCENT_COLORS = {
 // 1. EDUCATION 
 const education = [
     {
-        degree: "Bachelor of Computer Applications (BCA)",
-        institution: "MLA Academy of Higher Learning, Bengaluru",
-        dates: "2023 - 2026 (Expected)",
+        degree: "B.E CSE",
+        institution: "Chaitanya Bharathi Institute of Technology, Hyderabad",
+        dates: "2023 - 2027 (Expected)",
         details: ["Relevant Coursework: Data Structures, Database Management Systems, Advanced Algorithms, and Web Development Principles."],
     },
-    {
-        degree: "Pre-University Certification (PUC) - Commerce Stream",
-        institution: "JS Pre-University College, Bengaluru",
-        dates: "2021 - 2023",
-        details: [
-            "Core Subjects: Business Studies, Accountancy, Statistics, and Computer Science.",
-            "Established a strong foundation in commercial operations, financial analysis, and quantitative methods."
-        ],
-    },
+    
 ];
 
 // 2. INTERNSHIP EXPERIENCE - Single Internship entry
@@ -69,8 +61,6 @@ const experience = [
 const certifications = [
   { name: "Power BI", issuer: "SimpliLearn", date: "August 2025" },
   { name: "Cloud Application Development", issuer: "Skill India (PMKVY)", date: "Mar 2024" },
-  { name: "Digital Marketing Short-term Course", issuer: "Inspyr", date: "April 2024" },
-  { name: "Office Automation", issuer: "KSEAB", date: "July 2023" },
 ];
 
 // 4. PROJECTS
